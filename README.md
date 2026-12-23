@@ -31,39 +31,39 @@ Spent years working in internet backends and game development before shifting my
   </picture>
 
 <p align="center">
+  <a href="https://github.com/samuelj1519/bridge"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/bridge-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cards/bridge-light.svg">
+  <img alt="bridge: Orchestrate Codex CLI and agy from Codex Desktop or DeepSeek Harness. One conversation, multiple agents, real-time terminal visibility, and verified results." src="./assets/cards/bridge-light.svg" width="48%">
+</picture></a>
   <a href="https://github.com/samuelj1519/deep-think"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/deep-think-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/cards/deep-think-light.svg">
   <img alt="deep-think: An Agent Skill for checking claims, finding alternatives, and revisiting decisions." src="./assets/cards/deep-think-light.svg" width="48%">
 </picture></a>
+</p>
+<p align="center">
   <a href="https://github.com/samuelj1519/devnorm"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/devnorm-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/cards/devnorm-light.svg">
   <img alt="devnorm: Helps coding agents decide when a change needs review, and check it against the request." src="./assets/cards/devnorm-light.svg" width="48%">
 </picture></a>
-</p>
-<p align="center">
-  <a href="https://github.com/samuelj1519/macops"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/macops-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/cards/macops-light.svg">
-  <img alt="macops: A native-first CLI and inline terminal interface for Apple Silicon macOS." src="./assets/cards/macops-light.svg" width="48%">
-</picture></a>
-  <a href="https://github.com/samuelj1519/md-reader"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/md-reader-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/cards/md-reader-light.svg">
-  <img alt="md-reader: Turns the current Markdown document into a clean, read-only reading view, and back again." src="./assets/cards/md-reader-light.svg" width="48%">
+  <a href="https://github.com/samuelj1519/devnorm-source"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/devnorm-source-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cards/devnorm-source-light.svg">
+  <img alt="devnorm-source: Source for DevNorm’s agent skills and CLI, including the development standard, Lean 4 rules, and TLA+ models." src="./assets/cards/devnorm-source-light.svg" width="48%">
 </picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/samuelj1519/lingua-lens"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/lingua-lens-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/cards/lingua-lens-light.svg">
-  <img alt="lingua-lens: Translates comments, strings, and docs in VS Code and Cursor with your own LLM." src="./assets/cards/lingua-lens-light.svg" width="48%">
+  <a href="https://github.com/go-pantheon/janus"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/janus-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cards/janus-light.svg">
+  <img alt="janus: A high-performance gateway service framework for the go-pantheon ecosystem." src="./assets/cards/janus-light.svg" width="48%">
 </picture></a>
-  <a href="https://github.com/samuelj1519/go-blackjack"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/go-blackjack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/cards/go-blackjack-light.svg">
-  <img alt="go-blackjack: A blackjack game in Go with probability analysis and bankroll management." src="./assets/cards/go-blackjack-light.svg" width="48%">
+  <a href="https://github.com/go-pantheon/roma"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/roma-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cards/roma-light.svg">
+  <img alt="roma: A high-performance game core business service framework for the go-pantheon ecosystem." src="./assets/cards/roma-light.svg" width="48%">
 </picture></a>
 </p>
 
